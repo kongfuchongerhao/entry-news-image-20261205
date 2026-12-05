@@ -1,15 +1,17 @@
-# entry-<场slug>
+# news-image-20261205
 
-- 场次：<slug>
-- 奖金：$
-- 截止：<北京时间>
-- 占场人：<代号>
-- 要求摘要：<从竞赛页摘录>
-- 交付物：<平台要求的产物形式>
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/kongfuchongerhao/entry-news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/kongfuchongerhao/entry-news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-## 状态
-- [ ] 已占场报备
-- [ ] work 分支开工
-- [ ] 自检完成
-- [ ] 过总包终审（合并 main）
-- [ ] 已提交
+Sum up 5 December's world news in one image: your program writes one image of the day's news, an AI judge compares the images two at a time, and the 50 best win rates share $100.
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
