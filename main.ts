@@ -1,5 +1,6 @@
-// entry.png is the final image: six verified 2026-12-05 world-news stories (Hormuz F-16, Fujian tunnel fire,
-// Reko Diq hostages, Sarov blast, Lagarde to WEF, Papua unrest), drawn as a 1024x1024 newspaper front page.
+// entry.png is the final image: eight verified 2026-12-05 world-news stories (Reko Diq siege, Hormuz F-16,
+// Fujian tunnel fire, Fort Hood execution, Sarov blast, Papua unrest, Ebola, Lagarde to WEF) plus a briefs
+// ticker, drawn as a 1024x1024 newspaper front page.
 // A working news-image-daily entry (Node 22, standard library only): its image is the entry.png beside this file, and
 // the program copies it to /output/entry.png. A starting point, not a winner: replace the image. The gate takes a
 // whole PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels, and the judge sees exactly the bytes copied.
